@@ -1,0 +1,30 @@
+========================================
+      INVENTORY STATUS REPORT           
+========================================
+Total Unique Items: 10
+Total Inventory Qty: 302
+Total Portfolio Value: $1,249.81
+----------------------------------------
+Portfolio Value by Category:
+  - Drawing: $432.36
+  - Paper: $244.65
+  - Painting: $347.30
+  - Canvas: $181.50
+  - Tools: $44.00
+----------------------------------------
+Detailed Inventory (Sorted by SKU):
+  * [ACR-005] Acrylic Paint Set    | Cat: Painting   | Qty:   9 | Price: $14.99 | Status: REORDER
+  * [BRU-003] Round Brush          | Cat: Painting   | Qty:  18 | Price: $ 4.50 | Status: OK
+  * [CAN-004] Canvas Panel         | Cat: Canvas     | Qty:  22 | Price: $ 8.25 | Status: OK
+  * [ERS-008] Kneaded Eraser       | Cat: Drawing    | Qty:  50 | Price: $ 1.25 | Status: OK
+  * [MRK-006] Alcohol Markers      | Cat: Drawing    | Qty:  14 | Price: $19.99 | Status: OK
+  * [PAL-009] Paint Palette        | Cat: Painting   | Qty:  11 | Price: $ 3.99 | Status: OK
+  * [PEN-001] Graphite Pencil      | Cat: Drawing    | Qty: 120 | Price: $ 0.75 | Status: OK
+  * [PNB-002] Sketchbook           | Cat: Paper      | Qty:  35 | Price: $ 6.99 | Status: OK
+  * [RUL-010] Metal Ruler          | Cat: Tools      | Qty:  16 | Price: $ 2.75 | Status: OK
+  * [WCL-007] Watercolor Set       | Cat: Painting   | Qty:   7 | Price: $12.50 | Status: REORDER
+----------------------------------------
+Low Stock Alerts (2 items):
+  ALERT: Acrylic Paint Set (SKU: ACR-005) is low on stock! Qty: 9 (Reorder Level: 10)
+  ALERT: Watercolor Set (SKU: WCL-007) is low on stock! Qty: 7 (Reorder Level: 8)
+========================================

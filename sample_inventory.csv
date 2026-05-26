@@ -1,0 +1,11 @@
+sku,name,category,quantity,price,reorder_level
+PEN-001,Graphite Pencil,Drawing,120,0.75,25
+PNB-002,Sketchbook,Paper,35,6.99,10
+BRU-003,Round Brush,Painting,18,4.50,8
+CAN-004,Canvas Panel,Canvas,22,8.25,6
+ACR-005,Acrylic Paint Set,Painting,9,14.99,10
+MRK-006,Alcohol Markers,Drawing,14,19.99,5
+WCL-007,Watercolor Set,Painting,7,12.50,8
+ERS-008,Kneaded Eraser,Drawing,50,1.25,15
+PAL-009,Paint Palette,Painting,11,3.99,5
+RUL-010,Metal Ruler,Tools,16,2.75,5
